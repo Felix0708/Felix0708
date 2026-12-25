@@ -1,27 +1,48 @@
-# FELIX's Profile
-이동철 (LEE DONGCHUL)
-<br>
-Junior Developer
+# 이동철 · Dongchul Lee
 
-## Skill & Tech
-C# ・ Pyhon ・ TypeScript ・ JAVA
-<br>
-React ・ Next.js ・ SpringBoot
+**Software Engineer** — AI Agent · AI/Data Platform · Backend · AX/SA
 
-## Career
+낯선 시스템도 구조와 실행 흐름부터 파악해 권한·실패 경계를 세우고, 동료가 이어서 운영할 수 있는 상태까지 만듭니다.
 
-|Period|Company|work|
-|---|------|---|
-|2025.09</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~</br>20XX.0X|SoftBank, Corp.||
-|2022.04</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~</br>2025.07|Hitachi Channel Solutions, Corp.|- Maintenance -<br/>● Overseas ATM Bill Vertical Cassette Functional Inspection Program</br>● Function library Program of banknote cassettes</br>● Operation Management Program of Various Bill Cassette inspection</br>- Development -</br>● Overseas ATM Bill Horizontal Cassette Functional Inspection Program</br>● ATM Bill Cassette Appearance Inspection Program</br>● A sound analysis APP using Sound AI to check the gear abnormality</br>● Test Tube Identification using Image AI Program</br>● Development of Chatbots using LLM AI for ATM AR service Program|
+[![Portfolio](https://img.shields.io/badge/Portfolio-felix0708.github.io-111111?style=flat-square&logo=githubpages&logoColor=white)](https://felix0708.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dongchul%20Lee-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EB%8F%99%EC%B2%A0-%EC%9D%B4-457891232/)
+[![Email](https://img.shields.io/badge/Email-donguri9378%40gmail.com-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:donguri9378@gmail.com)
 
-## Ceritification
-AWS Certified Developer - Associate</br>Microsoft Azure Ai-900</br>JLPT(日本語能力試験) N1
+---
 
-## Contact me
-<a href="mailto:donguri9378@gmail.com"><img src="https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:donguri9378@gmail.com"/></a>
-<a href="https://www.linkedin.com/in/dongchul-lee-457891232"><img src="https://img.shields.io/badge/Linkedin-0A66C2?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/dongchul-lee-457891232"/></a>
+## Career (`4년 7개월`)
 
+| 기간 | 회사 / 조직 | 역할 및 주요 업무 |
+|---|---|---|
+| **2026.10 — 현재** | **SK텔레콤** · AI CIC AI Data플랫폼개발 | Data Platform Engineer — 데이터 플랫폼 고객 환경 맞춤 구성·테스트, 구축·배포 지원(K8s · Helm · ArgoCD · Rancher), OpenSearch 버전업·검증, 온보딩 문서 신규 작성 |
+| **2025.09 — 2026.09** | **SoftBank Corp.** · AI플랫폼개발과 | 시스템 엔지니어 — Dify 기반 사내 AI 플랫폼 운영 출시, 4개 시스템 연계·10+ 부서 이용 지원(2026.08), DSDL 단독 도입 제안·Milvus RAG 구축, 공통 RAG·사내 API 플러그인, Jenkins·Ansible 배포 전환(릴리즈 3~5h → 2~3h), Langfuse 도입 참여 |
+| **2022.04 — 2025.07** | **Hitachi Channel Solutions** · 솔루션소프트개발부 | SE / PO — ATM 멀티모달 음성 AI 챗봇 PoC(5인 팀 PO 겸 개발 · STT/HTTP API/Unity AR 구현 · Local SLM/RAG/VITS TTS 공동 검증), ATM 하드웨어 통신 미들웨어(C#·Java Android), AWS Lambda 음향 분석 Python 이식 |
 
+---
 
+## Featured Public Projects
 
+| 프로젝트 | 핵심 구조 및 검증 | 링크 |
+|---|---|---|
+| **Stock Trading** | TypeScript 상태머신 · 리스크 게이트 · AI 분석(읽기 전용)과 계좌 실행기(기본 잠금) 분리 · 다중 LLM 순차 폴백(시간 예산 공유·인증 오류 전환 금지) · 합성 데이터 회귀 테스트 41개 파일 | [Repo](https://github.com/Felix0708/stock-trading) |
+| **Stock Briefing** | 한·미·일(DART·SEC EDGAR·EDINET) 공시 정규화 · 역할별 Gemini 모델 분리 · Supabase pgvector 원문 근거 링크 RAG · GitHub Actions + Vercel 무료 티어 자동 운영(월 유지비 0원) · 테스트 24개 파일 | [Live](https://web-mu-inky-93.vercel.app) · [Repo](https://github.com/Felix0708/stock-briefing) |
+| **Record-Brief** | macOS 메뉴바 회의 녹음 · Swift `ScreenCaptureKit` 오디오 분리 캡처 · 로컬 `faster-whisper` 전사 · 문맥 화자추정(`녹취록_화자추정.md`)과 회의록 입력 격리 · 원본 트랙 보호 및 합성 테스트 | [Repo](https://github.com/Felix0708/Record-Brief) |
+
+> 전체 아키텍처 다이어그램, 의사결정 배경, 문제 해결 기록은 **[웹 포트폴리오](https://felix0708.github.io/)**에서 확인할 수 있습니다.
+
+---
+
+## Tech Stack
+
+- **Languages:** Python, TypeScript, C#, Java (Android), C++, Swift, SQL
+- **AI & Search:** Dify, RAG, Milvus, pgvector, OpenSearch, Hybrid Search (BM25 + Vector), OpenAI / Azure OpenAI / Gemini / Sarashina 연계, Langfuse, faster-whisper
+- **Backend & Data:** FastAPI, Node.js, Next.js, PostgREST, PostgreSQL, Supabase (RLS), Apache NiFi, DSDL, DataHub
+- **Infra & Ops:** Kubernetes (RKE2 · Rancher), Docker, Helm, ArgoCD, Jenkins, Ansible, GitHub Actions, AWS (Lambda · S3), Grafana, Zabbix, Vercel
+
+---
+
+## Certifications & Language
+
+- **Microsoft Certified: Azure AI Fundamentals (AI-900)** — 2025.03
+- **AWS Certified Developer – Associate** — 2024.04
+- **JLPT N1 (일본어)** — 2021.08 (일본어 개발·운영 및 유관 조직 협의 실무 수행)
