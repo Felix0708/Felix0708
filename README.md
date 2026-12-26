@@ -15,8 +15,8 @@
 | 기간 | 회사 / 조직 | 역할 및 주요 업무 |
 |---|---|---|
 | **2026.10 — 현재** | **SK텔레콤** · AI CIC AI Data플랫폼개발 | Data Platform Engineer — 데이터 플랫폼 고객 환경 맞춤 구성·테스트, 구축·배포 지원(K8s · Helm · ArgoCD · Rancher), OpenSearch 버전업·검증, 온보딩 문서 신규 작성 |
-| **2025.09 — 2026.09** | **SoftBank Corp.** · AI플랫폼개발과 | 시스템 엔지니어 — Dify 기반 사내 AI 플랫폼 운영 출시, 4개 시스템 연계·10+ 부서 이용 지원(2026.08), DSDL 단독 도입 제안·Milvus RAG 구축, 공통 RAG·사내 API 플러그인, Jenkins·Ansible 배포 전환(릴리즈 3~5h → 2~3h), Langfuse 도입 참여 |
-| **2022.04 — 2025.07** | **Hitachi Channel Solutions** · 솔루션소프트개발부 | SE / PO — ATM 멀티모달 음성 AI 챗봇 PoC(5인 팀 PO 겸 개발 · STT/HTTP API/Unity AR 구현 · LangChain/LlamaIndex 기반 RAG·Local SLM·VITS TTS 공동 검증), ATM 하드웨어 통신 미들웨어(C#·Java Android), AWS Lambda 음향 분석 Python 이식 |
+| **2025.09 — 2026.09** | **SoftBank Corp.** · AI플랫폼개발과 | System Engineer — Dify 기반 사내 AI 플랫폼 운영 출시, 4개 시스템 연계·10+ 부서 이용 지원(2026.08), DSDL 단독 도입 제안·Milvus RAG 구축, 공통 RAG·사내 API 플러그인, Jenkins·Ansible 배포 전환(릴리즈 3~5h → 2~3h), Langfuse 도입 참여 |
+| **2022.04 — 2025.07** | **Hitachi Channel Solutions** · 솔루션소프트개발부 | System Engineer / PO — ATM 멀티모달 음성 AI 챗봇 PoC(5인 팀 PO 겸 개발 · STT/HTTP API/Unity AR 구현 · LangChain/LlamaIndex 기반 RAG·Local SLM·VITS TTS 공동 검증), ATM 하드웨어 통신 미들웨어(C#·Java Android), AWS Lambda 음향 분석 Python 이식 |
 
 ---
 
