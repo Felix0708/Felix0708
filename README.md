@@ -24,10 +24,10 @@
 
 | 프로젝트 | 핵심 구조 및 검증 | 링크 |
 |---|---|---|
-| **KR/JP Payroll Guard** | 한·일 노동법·급여 검증 멀티턴 에이전트 · LangGraph HITL(`interrupt()`) · MCP 2.x Read-Only/Guarded-Write 물리 분리 · 120s HMAC 토큰·SQLite 409 멱등 원장 · 12케이스 Eval Harness(Ollama `75%→91.7%`, `agy-fast` P95 `-48.7%`) · `pytest 21 passed` | [Repo](https://github.com/Felix0708/krjp-payroll-guard) |
-| **Stock Trading** | TypeScript 상태머신 · 리스크 게이트 · AI 분석(읽기 전용)과 계좌 실행기(기본 잠금) 분리 · 다중 LLM 순차 폴백(시간 예산 공유·인증 오류 전환 금지) · 합성 데이터 회귀 테스트 41개 파일 | [Repo](https://github.com/Felix0708/stock-trading) |
-| **Stock Briefing** | 한·미·일(DART·SEC EDGAR·EDINET) 공시 정규화 · 역할별 Gemini 모델 분리 · Supabase pgvector 원문 근거 링크 RAG · GitHub Actions + Vercel 무료 티어 자동 운영(월 유지비 0원) · 테스트 24개 파일 | [Live](https://web-mu-inky-93.vercel.app) · [Repo](https://github.com/Felix0708/stock-briefing) |
-| **Record-Brief** | macOS 메뉴바 회의 녹음 · Swift `ScreenCaptureKit` 오디오 분리 캡처 · 로컬 `faster-whisper` 전사 · 문맥 화자추정(`녹취록_화자추정.md`)과 회의록 입력 격리 · 원본 트랙 보호 및 합성 테스트 | [Repo](https://github.com/Felix0708/Record-Brief) |
+| **KR/JP Payroll Guard** | 한·일 노동법·급여 검증 멀티턴 에이전트 · LangGraph HITL(`interrupt()`) · MCP 2.x Read-Only/Guarded-Write 물리 분리 · 120s HMAC·SQLite 409 원장 · 메모리 전용 PDF 계약서 PII 마스킹 · Consumer/개발자 보기 UI · 12케이스 Eval(Ollama `75%→91.7%`, `agy-fast` P95 `-48.7%`) · `pytest 25 passed` | [Repo](https://github.com/Felix0708/krjp-payroll-guard) |
+| **Stock Trading** | TypeScript 상태머신 · 리스크 게이트 · AI 분석(읽기 전용)과 계좌 실행기(기본 잠금·`manual-exits`) 분리 · 다중 LLM 순차 폴백(시간 예산 공유·인증 오류 전환 금지) · 합성 데이터 회귀 테스트 58개 파일 | [Repo](https://github.com/Felix0708/stock-trading) |
+| **Stock Briefing** | 한·미·일(DART·SEC EDGAR·EDINET) 공시 정규화 · 역할별 Gemini 모델 분리(429 fail-fast) · Next.js 16.5.3 · Supabase pgvector 원문 근거 링크 RAG · GitHub Actions + Vercel 무료 티어 자동 운영(월 유지비 0원) · 테스트 24개 파일 | [Live](https://web-mu-inky-93.vercel.app) · [Repo](https://github.com/Felix0708/stock-briefing) |
+| **Record-Brief** | Apple Silicon macOS 메뉴바 회의 녹음 · 한·일·영 7언어 Cohere Transcribe 2 · Sortformer 화자분리 · Whisper Turbo 폴백 · 전사 이상 검출(`전사_확인.md`) · 화자추정 입력 격리 · 선택 CLI(AGY/Codex/Claude) 프라이버시 경계 | [Repo](https://github.com/Felix0708/Record-Brief) |
 
 > 전체 아키텍처 다이어그램, 실화면 캡처, 의사결정 배경과 문제 해결 기록은 **[웹 포트폴리오](https://felix0708.github.io/)**에서 확인할 수 있습니다.
 
@@ -36,7 +36,7 @@
 ## Tech Stack
 
 - **실무 경험 (SKT · SoftBank · Hitachi):** Python, C#, Java(Android), C++, SQL · Dify, LangChain·LlamaIndex(PoC), RAG, Milvus, OpenSearch, Hybrid Search, OpenAI/Azure OpenAI/Gemini/Sarashina 연계, Langfuse · FastAPI, PostgREST, PostgreSQL, Apache NiFi, DSDL, DataHub · Kubernetes(RKE2·Rancher), Docker, Helm, ArgoCD, Jenkins, Ansible, AWS(Lambda·S3), Grafana, Zabbix
-- **개인 프로젝트 (회사 경력과 별도):** LangGraph(HITL), MCP 2.x(Read/Write 분리), Eval Harness, ModelRouter, HMAC-SHA256, SQLite WAL, TypeScript, Node.js, Next.js, Supabase(pgvector·RLS), faster-whisper, Swift(ScreenCaptureKit), GitHub Actions, Vercel
+- **개인 프로젝트 (회사 경력과 별도):** LangGraph(HITL), MCP 2.x(Read/Write 분리), Eval Harness, ModelRouter, HMAC-SHA256, SQLite WAL, pypdf(PII 마스킹), TypeScript, Node.js, Next.js 16, Supabase(pgvector·RLS), Cohere Transcribe 2, Sortformer, Whisper Turbo, Swift(ScreenCaptureKit), GitHub Actions, Vercel
 
 ---
 
